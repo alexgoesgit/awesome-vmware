@@ -151,6 +151,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 
 # Migration
 
+- [EnvMap](https://github.com/ammar-hassoun/envmap) - Open-source self-hosted control plane that moves VMs from VMware ESXi to Proxmox VE (preview).
 - [Migrate to Proxmox VE](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE) - Official guide for moving VMs to Proxmox VE, including the built-in ESXi import wizard.
 - [Migration Toolkit for Virtualization](https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization) - Orchestrated migration from vSphere, oVirt, OpenStack, Hyper-V and OVA to OpenShift Virtualization.
 - [Nutanix Move](https://www.nutanix.com/products/move) - Official warm migration from VMware ESXi (and Hyper-V, AWS, Azure) to Nutanix AHV.
