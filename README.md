@@ -47,6 +47,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 - [Parallels Desktop for Mac (Standard/Pro/Business Edition)](https://www.parallels.com/products/desktop/) - Run Windows, Linux, or macOS in virtual machines on a Mac.
 - [Microsoft Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/about/) - Lets you run multiple operating systems as virtual machines on Windows 10/11.
 - [Oracle VM VirtualBox (Enterprise)](https://www.oracle.com/virtualization/virtualbox/) - Popular open source, cross-platform, virtualization software.
+- [OSMates](https://osmates.com/) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [OrbStack](https://orbstack.dev/) - Fast Docker and Linux VM host for macOS, aimed at developers on Apple Silicon.
 - [UTM](https://mac.getutm.app/) - UTM is a full featured system emulator and virtual machine host for iOS and macOS. [[docs](https://docs.getutm.app/)]
 - [virt-manager](https://virt-manager.org/) - Desktop GUI for managing KVM and QEMU virtual machines through libvirt.
@@ -54,6 +55,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 - [Virtualbox with KVM Backend](https://github.com/cyberus-technology/virtualbox-kvm) - KVM Backend for VirtualBox (has to be build from source).
 - [VirtualProg](https://makeprog.com/main/Products/VirtualProg/VirtualProg.aspx) - VirtualProg is a modern and easy-to-use virtual machine manager built exclusively for macOS using Apple’s Virtualization Framework.
 - [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4.
+- [VMPal](https://vmpal.com/) - Fast macOS, Windows and Linux Virtual Machines for Apple Silicon.
 - [VMTek](https://www.getvmtek.com/) - Mac virtualization platform. Run multiple instances and versions of macOS, Linux and other operating systems side-by-side on a Mac.
 
 ## CLI-based
