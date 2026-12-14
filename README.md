@@ -165,6 +165,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 - [virt-v2v](https://www.libguestfs.org/virt-v2v.1.html) - Convert virtual machines from VMware, Xen and Hyper-V to run on KVM, including VirtIO driver injection.
 - [virtio-win](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/) - Windows VirtIO drivers required for disk, network and balloon devices after a VMware-to-KVM conversion.
 - [Xen Orchestra V2V](https://docs.xen-orchestra.com/xo5/v2v-migration-guide) - Warm migration from VMware ESXi to XCP-ng and the Vates stack.
+- [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate) - Open-source (MIT) offline WebAssembly planner and Rust CLI runner for cold and CBT warm VM migrations from VMware ESXi to Proxmox VE without VDDK.
 
 # VDI
 
