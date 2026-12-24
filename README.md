@@ -50,6 +50,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 - [OSMates](https://osmates.com/) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [OrbStack](https://orbstack.dev/) - Fast Docker and Linux VM host for macOS, aimed at developers on Apple Silicon.
 - [UTM](https://mac.getutm.app/) - UTM is a full featured system emulator and virtual machine host for iOS and macOS. [[docs](https://docs.getutm.app/)]
+- [UVM](https://utmvm.com/) - A paid Mac virtual machine app based on UTM, with guided Windows 11 ARM64 installation on Apple Silicon. [[guide](https://utmvm.com/blog/install-windows-11-on-mac-uvm/)]
 - [virt-manager](https://virt-manager.org/) - Desktop GUI for managing KVM and QEMU virtual machines through libvirt.
 - [Virtualbox](https://www.virtualbox.org/) - General-purpose full virtualizer for x86 hardware, targeted at server, desktop and embedded use.
 - [Virtualbox with KVM Backend](https://github.com/cyberus-technology/virtualbox-kvm) - KVM Backend for VirtualBox (has to be build from source).
