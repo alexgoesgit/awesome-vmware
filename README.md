@@ -42,6 +42,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 
 ## Desktop Alternatives
 
+- [BoxCraft](https://github.com/storytold/boxcraft) - A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.
 - [Flint](https://github.com/ccheshirecat/flint) - A modern, self-contained KVM management tool built for developers, sysadmins, and home labs who want zero bloat and maximum efficiency.
 - [GNOME Boxes](https://github.com/ubuntu/gnome-boxes) - Application of the GNOME Desktop Environment, used to access virtual systems. Boxes uses the QEMU, KVM, and libvirt virtualization technologies.
 - [Parallels Desktop for Mac (Standard/Pro/Business Edition)](https://www.parallels.com/products/desktop/) - Run Windows, Linux, or macOS in virtual machines on a Mac.
