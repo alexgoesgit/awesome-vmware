@@ -157,6 +157,7 @@ The solutions listed here offer similar functions to VMware virtualization produ
 
 # Migration
 
+- [clont](https://github.com/clont-app/clont) - Open-source read-only agent that shows what each VM costs and which ones sit unused, on vSphere before a move and on Proxmox VE after it.
 - [EnvMap](https://github.com/ammar-hassoun/envmap) - Open-source self-hosted control plane that moves VMs from VMware ESXi to Proxmox VE (preview).
 - [Migrate to Proxmox VE](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE) - Official guide for moving VMs to Proxmox VE, including the built-in ESXi import wizard.
 - [Migration Toolkit for Virtualization](https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization) - Orchestrated migration from vSphere, oVirt, OpenStack, Hyper-V and OVA to OpenShift Virtualization.
